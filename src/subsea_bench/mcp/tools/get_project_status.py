@@ -6,6 +6,7 @@ margin, review rounds used, questions asked, and analyses run.
 Cost: free (no charge).
 Sim-time advancement: none.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from subsea_bench.models import ProjectStatus
 

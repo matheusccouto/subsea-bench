@@ -4,6 +4,7 @@ The catalog exposes mooring hardware (studless chain, shackles, connectors)
 with grades, MBLs, and unit costs.
 The agent queries it via the query_catalog MCP tool.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from subsea_bench.models import BOM, CatalogItem
 

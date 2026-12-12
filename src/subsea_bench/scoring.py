@@ -4,6 +4,7 @@ Takes the completed ledger and a reference CAPEX value, and produces a single
 composite FinalScore.
 The two sub-scores are combined into a weighted composite.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from decimal import Decimal
 

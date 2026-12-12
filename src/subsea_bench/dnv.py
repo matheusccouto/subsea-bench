@@ -5,6 +5,7 @@ the analysis layer uses to verify mooring designs against the DNV standard.
 
 Reference: DNV-OS-E301 Position Mooring, Edition July 2018.
 """
+# Copyright (c) 2026 Matheus Couto
 
 
 def characteristic_capacity(mbl_kn: float, safety_factor: float) -> float:

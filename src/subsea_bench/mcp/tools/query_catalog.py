@@ -6,6 +6,7 @@ Returns a list of matching catalog items with grades, MBLs, and unit costs.
 Cost: free (no charge).
 Sim-time advancement: none.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from subsea_bench.models import CatalogItem
 

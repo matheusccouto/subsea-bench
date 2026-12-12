@@ -2,6 +2,7 @@
 
 All monetary values use Decimal for exact arithmetic.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from decimal import Decimal
 

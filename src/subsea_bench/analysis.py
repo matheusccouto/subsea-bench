@@ -4,6 +4,7 @@ The agent submits a Python script (using MoorPy or similar) that is run in a
 restricted subprocess.
 Results are returned as structured data.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from pathlib import Path
 

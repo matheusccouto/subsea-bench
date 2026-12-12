@@ -3,6 +3,7 @@
 These models define the data exchange surface between the MCP tools, the
 supervisor, the workspace, and the scoring engine. No business logic here.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from decimal import Decimal
 from enum import StrEnum
