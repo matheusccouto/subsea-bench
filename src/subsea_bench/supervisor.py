@@ -4,6 +4,7 @@ The Supervisor mediates all communication between the agent and the simulated
 client (Devana Subsea).
 It answers technical questions and reviews design submissions.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from subsea_bench.models import ReviewVerdict, ReviewVerdictKind, SupervisorResponse
 

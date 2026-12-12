@@ -4,6 +4,7 @@ ProjectLedger tracks simulated time, applies charges from tool use, and
 computes engineering margin as the basis for the first scoring metric.
 Wraps the ``models.Ledger`` data model with business logic.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from decimal import Decimal
 

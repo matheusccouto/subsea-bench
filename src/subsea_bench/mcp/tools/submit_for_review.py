@@ -7,6 +7,7 @@ and returns a verdict (approved / rejected / conditional).
 Cost: REVIEW_FEE per call (see config.py).
 Sim-time advancement: 2.0 simulated days per call.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from subsea_bench.models import ReviewVerdict
 

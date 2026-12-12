@@ -3,6 +3,7 @@
 Each benchmark run gets an isolated workspace directory pre-populated with
 the scenario brief, reference documents, and task instructions.
 """
+# Copyright (c) 2026 Matheus Couto
 
 from pathlib import Path
 
